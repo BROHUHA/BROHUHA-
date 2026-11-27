@@ -175,12 +175,12 @@ export const featuredProjects = [
   },
   {
     id: 4,
-    title: 'YZ Music Web',
-    tagline: 'High-Fidelity Audiophile Web Audio Player',
-    category: 'Web Audio App',
-    description: 'Sleek streaming audio platform featuring low-latency playback, live waveform spectrum analysis, and custom playlists.',
-    url: 'https://yzmusic-promode.vercel.app',
-    tags: ['Web Audio API', 'Canvas Visualizer', 'JavaScript'],
+    title: 'Znode Music',
+    tagline: 'Liquid Glass Music Streaming & Web Audio Client',
+    category: 'Music Streaming & Web Audio',
+    description: 'Modern music streaming platform featuring dual engine playback, a 10 band Web Audio equalizer, live synced lyrics, and shared listening rooms.',
+    url: 'https://znmusic.vercel.app',
+    tags: ['React 18', 'TypeScript', 'Web Audio API', 'Zustand'],
   },
   {
     id: 5,
