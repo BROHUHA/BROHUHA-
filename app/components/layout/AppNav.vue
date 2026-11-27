@@ -6,7 +6,7 @@
       </button>
     </div>
 
-    <div ref="navWrapperRef" class="nav-wrapper fixed top-0 right-0 z-95 flex flex-col justify-center items-center w-full h-lvh bg-black text-white text-4xl sm:text-6xl md:text-7xl text-center transition-all duration-500 ease-in-out" :class="isOpen ? 'open' : 'pointer-events-none'">
+    <div ref="navWrapperRef" class="nav-wrapper fixed top-0 right-0 z-95 flex flex-col justify-center items-center w-full h-lvh bg-black text-white text-4xl sm:text-6xl md:text-7xl text-center" :class="isOpen ? 'open' : 'pointer-events-none'">
       <AnimationGlitch v-if="isOpen" class="absolute z-10 inset-0 h-screen" />
       <nav class="main-navigation" aria-label="Main navigation">
         <ul class="relative z-90 flex flex-col gap-3 sm:gap-4 p-8 sm:p-12 uppercase" @click="isOpen = false">
@@ -62,12 +62,13 @@
   onMounted(() => {
     let isFirstPageLoad = true;
 
-    gsap.set(navWrapperRef.value, { clipPath: 'inset(0% 0% 100% 0%)', })
+    gsap.set(navWrapperRef.value, { clipPath: 'inset(0% 0% 100% 0%)', autoAlpha: 0 })
 
     const tlOpen = gsap
       .timeline({
         paused: true,
         onStart() {
+          gsap.set(navWrapperRef.value, { autoAlpha: 1 })
           gsap.set('.nav-wrapper ul li', {
             clipPath: 'inset(0% 0% 0% 0%)',
             autoAlpha: 1,
@@ -97,19 +98,17 @@
     const tlClose = gsap
       .timeline({
         paused: true,
+        onComplete() {
+          gsap.set(navWrapperRef.value, { autoAlpha: 0 })
+        }
       })
-      .fromTo('.nav-wrapper ul li', {
-        autoAlpha: 1,
-        y: 0,
-      }, {
+      .to('.nav-wrapper ul li', {
         duration: 0.4,
         autoAlpha: 0,
         y: -50,
         ease: 'power4.in',
       })
-      .fromTo(navWrapperRef.value, {
-        clipPath: 'inset(0% 0% 0% 0%)',
-      }, {
+      .to(navWrapperRef.value, {
         duration: 0.1,
         clipPath: 'inset(0% 0% 100% 0%)',
         ease: 'power4.inOut'
@@ -119,13 +118,8 @@
     watchEffect(() => {
       if (isOpen.value) {
         tlOpen.play(0)
-      } else {
-        // Avoid animation on first page load.
-        if (!isFirstPageLoad) {
-          tlClose.play(0)
-        } else {
-          tlClose.revert()
-        }
+      } else if (!isFirstPageLoad) {
+        tlClose.play(0)
       }
 
       isFirstPageLoad = false
@@ -135,6 +129,11 @@
 </script>
 
 <style scoped>
+  .nav-wrapper {
+    clip-path: inset(0% 0% 100% 0%);
+    visibility: hidden;
+  }
+
   .button-nav-icon {
     animation: anim-icon-init .7s .2s ease forwards;
     transform: scaleX(0);

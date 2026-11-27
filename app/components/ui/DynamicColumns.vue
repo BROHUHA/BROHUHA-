@@ -20,8 +20,9 @@
     }
   })
 
-  // Pick a random number of columns between min and max.
-  const numColumns = computed(() => {
+  // Pick a random number of columns between min and max, consistent across SSR hydration.
+  const colId = useId();
+  const numColumns = useState(`dynamic-cols-${colId}`, () => {
     return Math.floor(Math.random() * (props.max - props.min + 1)) + props.min
   })
 

@@ -61,7 +61,7 @@
     'Electric maze of waves',
     'Tangent of a sonic citizen'
   ];
-  const randomIndex = import.meta.client ? Math.floor(Math.random() * 6) : 0;
+  const randomIndex = useState('preloader-text-idx', () => Math.floor(Math.random() * 6));
   let ctx = gsap.context(() => { });
 
   onMounted(async () => {
