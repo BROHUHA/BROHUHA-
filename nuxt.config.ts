@@ -34,7 +34,7 @@ export default defineNuxtConfig({
   ],
   site: {
     url: 'https://4bin.vercel.app',
-    name: '4bin - Abin Binoy (BROHUHA)',
+    name: '4BIN',
   },
   sitemap: {
     urls: [
@@ -84,8 +84,12 @@ export default defineNuxtConfig({
           content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
         },
         {
+          name: 'application-name',
+          content: '4BIN',
+        },
+        {
           property: 'og:site_name',
-          content: '4bin - Abin Binoy',
+          content: '4BIN',
         },
         {
           property: 'og:title',
@@ -149,7 +153,7 @@ export default defineNuxtConfig({
         },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'format-detection', content: 'telephone=no' },
-        { name: 'apple-mobile-web-app-title', content: '4bin' },
+        { name: 'apple-mobile-web-app-title', content: '4BIN' },
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
@@ -170,9 +174,9 @@ export default defineNuxtConfig({
                 '@type': 'WebSite',
                 '@id': 'https://4bin.vercel.app/#website',
                 'url': 'https://4bin.vercel.app',
-                'name': '4bin - Abin Binoy Portfolio',
-                'alternateName': ['4bin', '4bin binoy', 'BROHUHA', 'Abin Binoy'],
-                'description': 'Official developer portfolio of 4bin (Abin Binoy / BROHUHA)',
+                'name': '4BIN',
+                'alternateName': ['Abin Binoy', '4bin', 'BROHUHA'],
+                'description': 'Official developer portfolio of Abin Binoy (4BIN / BROHUHA)',
                 'publisher': {
                   '@id': 'https://4bin.vercel.app/#person'
                 }
