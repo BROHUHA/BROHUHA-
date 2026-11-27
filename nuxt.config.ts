@@ -154,6 +154,7 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'format-detection', content: 'telephone=no' },
         { name: 'apple-mobile-web-app-title', content: '4BIN' },
+        { name: 'thumbnail', content: 'https://4bin.vercel.app/images/band/lookdown.png' },
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
@@ -182,11 +183,28 @@ export default defineNuxtConfig({
                 }
               },
               {
+                '@type': 'WebPage',
+                '@id': 'https://4bin.vercel.app/#webpage',
+                'url': 'https://4bin.vercel.app',
+                'isPartOf': {
+                  '@id': 'https://4bin.vercel.app/#website'
+                },
+                'about': {
+                  '@id': 'https://4bin.vercel.app/#person'
+                },
+                'thumbnailUrl': 'https://4bin.vercel.app/images/band/lookdown.png',
+                'primaryImageOfPage': {
+                  '@type': 'ImageObject',
+                  'url': 'https://4bin.vercel.app/images/band/lookdown.png'
+                }
+              },
+              {
                 '@type': 'Person',
                 '@id': 'https://4bin.vercel.app/#person',
                 'name': 'Abin Binoy',
                 'alternateName': ['4bin', '4bin binoy', 'BROHUHA', 'abinbinoy'],
                 'url': 'https://4bin.vercel.app',
+                'image': 'https://4bin.vercel.app/images/band/lookdown.png',
                 'jobTitle': 'Full-Stack Developer',
                 'sameAs': [
                   'https://github.com/BROHUHA',
