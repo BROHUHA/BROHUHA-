@@ -9,6 +9,7 @@
  * this function should be reliable enough for most use cases.
  */
 export function isSafari() {
+  if (import.meta.server || typeof navigator === 'undefined') return false;
   // Chromium-based browsers support navigator.userAgentData
   if (navigator.userAgentData) {
     return navigator.userAgentData.brands.some(b => b.brand === "Safari");
@@ -23,6 +24,7 @@ export function isSafari() {
  * Returns true if the browser is Firefox Mobile on Android or iOS.
  */
 export function isFirefoxMobile() {
+  if (import.meta.server || typeof navigator === 'undefined') return false;
   const ua = navigator.userAgent.toLowerCase();
   return ua.includes('firefox') && /android|iphone|ipad|ipod|mobile/.test(ua);
 }

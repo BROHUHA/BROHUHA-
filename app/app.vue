@@ -14,20 +14,32 @@
   import { VueLenis, useLenis } from 'lenis/vue';
   import gsap from "gsap";
 
+  const route = useRoute();
+  const canonicalPath = computed(() => {
+    const path = route.path === '/music' ? '/works' : route.path;
+    return path === '/' ? '' : path.replace(/\/+$/, '');
+  });
+
+  useHead({
+    link: [
+      {
+        rel: 'canonical',
+        href: () => `https://4bin.vercel.app${canonicalPath.value}`,
+      },
+    ],
+  });
+
   const lenisRef = ref()
 
-  // const lenis = useLenis(({ scroll }) => {
-  //   // console.log(scroll)
-  // })
+  function updateLenis(time) {
+    lenisRef.value?.lenis?.raf(time * 1000)
+  }
 
-  watchEffect((onInvalidate) => {
-    function update(time) {
-      lenisRef.value?.lenis?.raf(time * 1000)
-    }
-    gsap.ticker.add(update)
+  onMounted(() => {
+    gsap.ticker.add(updateLenis)
+  })
 
-    onInvalidate(() => {
-      gsap.ticker.remove(update)
-    })
+  onUnmounted(() => {
+    gsap.ticker.remove(updateLenis)
   })
 </script>

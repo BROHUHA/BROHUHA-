@@ -479,10 +479,10 @@
   };
 
   useSeoMeta({
-    title: 'Contact & Connect | 4bin - Abin Binoy (BROHUHA)',
+    title: '4bin Contact & Connect | Abin Binoy (BROHUHA)',
     description: 'Get in touch with 4bin (Abin Binoy / BROHUHA) for full-stack software development, collaboration, or engineering inquiries.',
-    keywords: 'contact 4bin, abin binoy email, brohuha contact, contact software developer, hire abin binoy',
-    ogTitle: 'Contact & Connect | 4bin - Abin Binoy (BROHUHA)',
+    keywords: '4bin contact, contact 4bin, abin binoy email, brohuha contact, contact software developer, hire abin binoy',
+    ogTitle: '4bin Contact & Connect | Abin Binoy (BROHUHA)',
     ogDescription: 'Get in touch with 4bin (Abin Binoy / BROHUHA) for full-stack software development, collaboration, or engineering inquiries.',
     ogUrl: 'https://4bin.vercel.app/contact',
     ogImage: 'https://4bin.vercel.app/images/og-cover.jpg',

@@ -729,10 +729,12 @@
   });
 
   useSeoMeta({
-    title: 'Resume & Experience | Abin Binoy - Full-Stack & Cloud Engineer',
-    description: 'Professional resume, technical skills, education, and cloud architecture background of Abin Binoy. Based in Kerala, India.',
-    ogTitle: 'Resume & Experience | Abin Binoy',
+    title: '4bin Resume | Abin Binoy - Full-Stack & Cloud Engineer',
+    description: 'Professional resume, technical skills, education, and cloud architecture background of 4bin (Abin Binoy / BROHUHA). Based in Kerala, India.',
+    keywords: '4bin resume, abin binoy resume, 4bin cv, abin binoy cv, full stack developer resume, brohuha resume',
+    ogTitle: '4bin Resume | Abin Binoy - Full-Stack & Cloud Engineer',
     ogDescription: 'Full-Stack Software Engineer & Cloud Architect with 2+ years experience building distributed systems, data pipelines, and responsive web applications.',
+    ogUrl: 'https://4bin.vercel.app/resume',
     ogImage: 'https://4bin.vercel.app/images/og-cover.jpg',
     twitterCard: 'summary_large_image',
     twitterImage: 'https://4bin.vercel.app/images/og-cover.jpg',

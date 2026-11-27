@@ -2,10 +2,13 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  ssr: false, // Need to disable server-side rendering to prevent error 500 (no idea why yet).
+  ssr: true,
   compatibilityDate: '2024-11-01',
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
+  build: {
+    transpile: ['gsap'],
+  },
   vite: {
     plugins: [
       tailwindcss(),
@@ -32,6 +35,21 @@ export default defineNuxtConfig({
   site: {
     url: 'https://4bin.vercel.app',
     name: '4bin - Abin Binoy (BROHUHA)',
+  },
+  sitemap: {
+    urls: [
+      '/',
+      '/works',
+      '/resume',
+      '/contact',
+      '/insights',
+      '/works/btscanner',
+      '/works/znode',
+      '/works/apkcook',
+      '/works/allqr',
+      '/works/portfolio',
+      '/works/about',
+    ],
   },
   content: {
     renderer: {
@@ -134,7 +152,6 @@ export default defineNuxtConfig({
         { name: 'apple-mobile-web-app-title', content: '4bin' },
       ],
       link: [
-        { rel: 'canonical', href: 'https://4bin.vercel.app' },
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
         { rel: 'shortcut icon', type: 'image/x-icon', href: '/favicon.ico' },
         { rel: 'icon', type: 'image/svg+xml', media: '(prefers-color-scheme: light)', href: '/favicons/favicon-light-mode.svg' },
@@ -169,8 +186,8 @@ export default defineNuxtConfig({
                 'jobTitle': 'Full-Stack Developer',
                 'sameAs': [
                   'https://github.com/BROHUHA',
-                  'https://www.linkedin.com/in/abinbinoy',
-                  'https://abinbinoy.vercel.app'
+                  'https://www.linkedin.com/in/abinn-binoyy/',
+                  'https://4bin.vercel.app'
                 ],
                 'knowsAbout': [
                   'Full-Stack Web Development',
@@ -178,6 +195,40 @@ export default defineNuxtConfig({
                   'Python & Machine Learning',
                   'Android Security & Reverse Engineering',
                   'Cloud Architecture'
+                ]
+              },
+              {
+                '@type': 'ItemList',
+                '@id': 'https://4bin.vercel.app/#navigation',
+                'itemListElement': [
+                  {
+                    '@type': 'SiteNavigationElement',
+                    'position': 1,
+                    'name': '4bin Works',
+                    'description': 'Featured engineering projects including BT-Scanner, Znode Music, APKCook, AllQR, Portfolio, and About.',
+                    'url': 'https://4bin.vercel.app/works'
+                  },
+                  {
+                    '@type': 'SiteNavigationElement',
+                    'position': 2,
+                    'name': '4bin Resume',
+                    'description': 'Professional resume, technical skills, education, and cloud architecture experience of Abin Binoy.',
+                    'url': 'https://4bin.vercel.app/resume'
+                  },
+                  {
+                    '@type': 'SiteNavigationElement',
+                    'position': 3,
+                    'name': '4bin Contact',
+                    'description': 'Direct contact and collaboration inquiries for Abin Binoy (4bin / BROHUHA).',
+                    'url': 'https://4bin.vercel.app/contact'
+                  },
+                  {
+                    '@type': 'SiteNavigationElement',
+                    'position': 4,
+                    'name': '4bin Insights',
+                    'description': 'Technical articles, notes, and system insights by Abin Binoy.',
+                    'url': 'https://4bin.vercel.app/insights'
+                  }
                 ]
               }
             ]
