@@ -57,7 +57,7 @@ Engineered with modern reactive single-page architecture, hardware-accelerated 6
 | **Cabix** | Lift Technician &amp; Maintenance Web App | React • Next.js • Node.js • TailwindCSS | [cabix.vercel.app ↗](https://cabix.vercel.app) |
 | **Iceberg Concept** | Free Developer &amp; Designer Resource Directory | Next.js • React • TailwindCSS • Web API | [tipoficeberg.vercel.app ↗](https://tipoficeberg.vercel.app) |
 | **ALLQR** | Universal Dynamic QR Generator &amp; Scanner | Vue 3 • Nuxt • Canvas API • TailwindCSS | [allqr.vercel.app ↗](https://allqr.vercel.app) |
-| **YZ Music Web** | High-Fidelity Audiophile Web Audio Player | Web Audio API • Canvas Visualizer • JS | [yzmusic-promode.vercel.app ↗](https://yzmusic-promode.vercel.app) |
+| **Znode Music** | Liquid Glass Music Streaming &amp; Web Audio Client | React 18 • TypeScript • Web Audio API • Zustand | [znmusic.vercel.app ↗](https://znmusic.vercel.app) |
 | **APKCook** | Android App Security &amp; Dynamic Tooling Platform | .NET 8 • Avalonia UI • TypeScript • Frida | [apkcook.vercel.app ↗](https://apkcook.vercel.app) |
 | **BT-Scanner** | AI Brain Tumor MRI Diagnostic Suite | Python • TensorFlow • OpenCV • CNN | [github.com/BROHUHA/BT-Scanner ↗](https://github.com/BROHUHA/BT-Scanner) |
 
