@@ -89,6 +89,84 @@ export const albums = [
   },
   {
     id: 2,
+    slug: 'znode',
+    title: 'ZNODE MUSIC',
+    images: {
+      cover: 'cover.png',
+      back: 'back.png',
+      galleta: 'galleta.png',
+      bg: 'bg.png',
+    },
+    year: 2026,
+    releaseDate: '2026-11-27',
+    category: 'Music Streaming & Web Audio',
+    meta: {
+      description: 'Znode Music (ZN) is a modern music streaming client inspired by Apple Music liquid glass design.',
+    },
+    basicInfo: 'Znode Music (ZN) is a music streaming web client inspired by Apple Music liquid glass design. It combines dual engine streaming (YouTube Music InnerTube and 320kbps JioSaavn matching), a 10 band Web Audio equalizer with a 2D tone pad, live synced lyrics, and Listen Together party rooms.',
+    howToUse: '# Clone repository\ngit clone https://github.com/BROHUHA/Znode.git\ncd Znode\n\n# Install dependencies\nnpm install\n\n# Start development server\nnpm run dev',
+    player: null,
+    social: [
+      {
+        label: 'Visit Site',
+        link: 'https://znmusic.vercel.app',
+        icon: 'lucide:globe',
+      },
+      {
+        label: 'GitHub Repository',
+        link: 'https://github.com/BROHUHA/Znode',
+        icon: 'simple-icons:github',
+      },
+    ],
+    videos: {
+      youtube: [],
+    },
+    bgVideo: null,
+    tracklist: [
+      {
+        name: 'React 18 & TypeScript 5.6',
+        reason: 'Declarative, strictly typed component architecture powering fluid playback controls, queue management, and responsive views.',
+      },
+      {
+        name: 'Web Audio API & 10 Band EQ',
+        reason: 'Studio audio DSP pipeline implementing 10 band biquad filtering, Bass Boost and Vocal presets, and an interactive 2D tone pad.',
+      },
+      {
+        name: 'Dual Engine Streaming Core',
+        reason: 'Integrates YouTube Music InnerTube API with automated 320kbps AAC/M4A JioSaavn matching and HLS.js adaptive playback.',
+      },
+      {
+        name: 'Liquid Glass UI',
+        reason: 'Frosted glassmorphism interface with backdrop blur, ambient inverted artwork reflection, and spring physics swipe gestures.',
+      },
+      {
+        name: 'Zustand 5 State Engine',
+        reason: 'Lightweight persistent state management synchronizing playback queues, equalizer profiles, and party room states.',
+      },
+      {
+        name: 'Live Synced Lyrics',
+        reason: 'Word and line synced lyric engine powered by LRCLIB and Musixmatch with tap to seek and instrumental intro indicators.',
+      },
+      {
+        name: 'Listen Together Party Rooms',
+        reason: 'Shared playback rooms across multiple devices with clock drift compensation and instant room link sharing.',
+      },
+      {
+        name: 'ColorThief & Fast Average Color',
+        reason: 'Dynamic palette extraction from album artwork generating smooth ambient gradients behind the player.',
+      },
+      {
+        name: 'Vercel Serverless API Proxies',
+        reason: 'Dedicated serverless functions (/api/innertube, /api/jiosaavn, /api/download) handling CORS, OAuth flows, and track downloads.',
+      },
+      {
+        name: 'Vite 5 & Tailwind CSS 3.4',
+        reason: 'Fast bundling and utility styling delivering quick load times across mobile and desktop screens.',
+      },
+    ],
+  },
+  {
+    id: 2,
     slug: 'apkcook',
     title: 'APKCOOK',
     images: {
